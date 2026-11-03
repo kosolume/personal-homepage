@@ -4,7 +4,7 @@ A responsive personal homepage created for **CS 5610: Web Development** at North
 
 The Personal Homepage presents my background, professional journey, personal interests, transition into Information Technology and Computer Science, and selected technical projects through a modern, interactive, and accessible front-end website.
 
-- URL: [Live Site](https://jpaintsil-neu.github.io/personal-homepage/)
+- URL: [Live Site](https://kosolume.github.io/personal-homepage/)
 
 ## Screenshot
 
@@ -18,7 +18,7 @@ The screenshot above shows the current homepage implementation of **The Personal
 
 **John Paintsil**
 
-- GitHub: [jpaintsil-neu](https://github.com/jpaintsil-neu)
+- GitHub: [kosolume](https://github.com/kosolume)
 - Course Page: [CS 5610 — Web Development](https://johnguerra.co/classes/webDevelopment_online_fall_2026/)
 
 ## Project Objective
@@ -200,7 +200,7 @@ It includes:
 ### 1. Clone the Repository
 
 ```bash
-git clone https://github.com/jpaintsil-neu/personal-homepage.git
+git clone https://github.com/kosolume/personal-homepage.git
 ```
 
 ### 2. Navigate to the Project
